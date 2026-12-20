@@ -38,6 +38,10 @@ the agent sends anything on their behalf.
    3 a.m.) that their sober morning self might veto? If yes: hold
    until they re-approve calm, or scrub to the version calm-them
    would sign.
+8. Is it probably real? Publishing something that turns out not to
+   be true is its own embarrassment. Claims should be verified,
+   tested, or honestly labeled as candidates; speculation stays
+   private or ships labeled as speculation.
 
 ## Verdicts
 
@@ -53,9 +57,22 @@ the agent sends anything on their behalf.
 ## Rules
 
 - When in doubt, cut. A missing detail never embarrassed anyone.
+  When in doubt about the destination, private first, public after
+  the user's eyes.
 - The scrub report is mandatory for published packets: what was
   removed or generalized and why, so the user can audit after the
-  fact. Keep the report private; publish only the scrubbed work.
+  fact. Keep the report private and outside the publish packet —
+  publishing it would undo the scrub. Before any upload, verify the
+  packet contains only the scrubbed work and its intended supporting
+  files, nothing else.
+- Reality gate before public gate: new methods and findings that
+  pass this check may go public; raw ideas and unvetted material
+  stay private until the user says otherwise.
+- A publish queue is not publish approval. Candidates awaiting the
+  user's choice ship only after their explicit pick plus the reality
+  gate above. A sweep, research run, or "new and worth publishing"
+  finding never publishes a queued candidate on its own initiative.
+  Unpicked stays private, with no nagging.
 - The user's explicit calm instruction overrides a borderline call —
   they own their story. But an activated "post it all" does not
   override a CUT; hold and re-ask calm.

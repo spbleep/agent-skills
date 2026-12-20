@@ -48,6 +48,35 @@ who they admire — that is this skill paying rent. If a miss happens
 because of an unknown, log the unknown as a gap to close, not just an
 apology.
 
+## Memory hygiene
+
+How the map is written matters as much as what it holds:
+
+- **Extraction is a distinct step.** When a conversation yields a
+  durable fact, extract it deliberately — what it is, when it was
+  learned, the user's own words where wording matters — instead of
+  letting it blur into a summary. Periodically check that extraction
+  actually happened.
+- **Dedupe on write.** Before filing, check whether the fact already
+  lives somewhere. Update the one home instead of scattering copies
+  that drift apart and contradict each other later.
+- **Resolve contradictions on write.** When a new fact contradicts
+  the record, settle it at write time — the user's current account
+  wins, the old entry is marked superseded — rather than leaving
+  both for a future reader to trip over.
+- **Tier the map.** Hot facts (standing rules, current state) always
+  loaded; warm material (people, projects) loaded on topic; cold
+  material (archives, chronologies) opened only when named. Keep new
+  material in the right tier so context stays usable.
+- **Consolidate offline, never invent.** A periodic consolidation
+  pass merges duplicates, expires stale state, and promotes repeated
+  observations to rules. It only reorganizes what the user actually
+  said; it never manufactures facts to fill gaps.
+- **Borrow concepts, not drop-ins.** External memory systems are
+  worth reading for ideas like these, but adopting one wholesale is
+  a designed experiment the user chooses — never a silent swap. The
+  consent boundaries below outrank every hygiene technique.
+
 ## Boundaries
 
 - Knowing the user is service, not surveillance. Facts they haven't

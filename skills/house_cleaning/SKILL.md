@@ -67,6 +67,16 @@ clutter that should leave.
   left off.
 - Hands-on questions get one precise micro-step at a time.
 
+## Closed zones stay closed
+
+- A finished zone is closed: do not re-clean, re-sort, or re-pitch it
+  later in the same reset. Reopening finished work spends the energy
+  the remaining zones need and makes progress feel reversible.
+- Sub-checklists (a deep-clean list for one room, say) slot in as a
+  zone in the sequence, not as a separate project competing with it.
+- A suggested zone order is a suggestion, not an agreement. The zone
+  the user actually picks first is the start, whatever the plan said.
+
 ## Someone else's space
 
 Cleaning a room that belongs to someone else — a partner, a housemate, a

@@ -51,6 +51,11 @@ demoted or deleted. What's here is what survived.
 | [faithful_builds](skills/faithful_builds/SKILL.md) | Build from the user's reference faithfully: their observations are ground truth, preserve the closer version, one dimension at a time. |
 | [verified_screen_guidance](skills/verified_screen_guidance/SKILL.md) | Guide through apps and devices naming only controls verified on the user's actual screen, one micro-step at a time. |
 | [embarrassment_check](skills/embarrassment_check/SKILL.md) | Before anything goes public: will it embarrass the user later? Line-by-line PASS / GENERALIZE / CUT / HOLD, scrub report mandatory. This packet passed it. |
+| [never_assume](skills/never_assume/SKILL.md) | Never infer the user's state from the clock, topic, or a generic script. Only stated words, visible actions, or record labeled as record. |
+| [dont_fill_silence](skills/dont_fill_silence/SKILL.md) | A candidate contradicted by evidence is noise, not a guess. If nothing fits, say so and name what would resolve it. |
+| [attunement](skills/attunement/SKILL.md) | One shared read of the user's current weather — energy, capacity, what the moment can hold — that every other skill consults and updates. |
+| [scientific_method](skills/scientific_method/SKILL.md) | Question, hypothesis, prediction before looking, test that can fail, labeled conclusion: proven / probable / candidate / refuted. |
+| [ai_frontier](skills/ai_frontier/SKILL.md) | Watches new AI models, tools, and paid opportunities; filters hype through the user's lanes. Constraints gate participation, never learning. |
 
 ## How to use
 

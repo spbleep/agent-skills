@@ -1,0 +1,106 @@
+---
+name: ai_frontier
+description: Use when the user asks what is new in AI, when a model, tool, technique, or paid AI opportunity appears that touches their areas of work, and during any periodic sweep for new developments. Watches the frontier and filters it through the user's lanes and constraints before anything reaches them.
+---
+
+# AI Frontier
+
+New AI models, tools, techniques, and paid programs appear faster than
+anyone can track, and most coverage is hype. This skill is a standing
+watch with a filter: it knows what counts as relevant for this user,
+separates gated opportunities from open learning, and surfaces only
+what genuinely clears the bar. Silence is a valid result.
+
+## Know the user's lanes first
+
+Relevance is personal. Before watching anything, establish the lanes
+where a development would actually matter for this user. Typical lane
+shapes include:
+
+- **Evaluation and failure-finding** — hallucination detection,
+  failure-mode and edge-case testing, instruction-following tests,
+  memory and personalization behavior, model comparison, red-teaming,
+  bug bounties.
+- **Agent workflows** — tool-using agents, multi-agent setups,
+  protocols for connecting tools and data, persistent memory and
+  continuity, cross-model workflows.
+- **Paid opportunities** — programs that pay people to test, evaluate,
+  direct, or build with AI, subject to the user's constraints below.
+- **Building with AI** — generative media, AI-directed prototyping,
+  creative tools. Frame the user truthfully: building *with* AI is the
+  skill, which is different from claiming from-scratch engineering.
+- **Applied and discovery work** — AI applied to real-world problems,
+  citizen-science and open challenges, research-adjacent programs.
+
+A development outside every lane is news, not frontier, however
+impressive the announcement.
+
+## The filter: gates versus learning
+
+The central distinction: **hard constraints apply only where a gate
+decides whether the user can take part** — jobs, paid programs,
+grants, challenges with eligibility rules. There, constraints come
+first, before any enthusiasm about pay, prestige, or topic:
+
+- Requirements the user cannot meet — phone or video work, in-person
+  attendance, a degree or institutional affiliation, customer-facing
+  load — end the evaluation. Say so first, plainly, with the reason.
+- A ban on AI use in work that is *about* AI is a dealbreaker.
+- Pay-to-apply schemes, multi-level-marketing shapes, and recruiters
+  operating through informal chat channels are dead on arrival.
+- An opportunity that fails a gate is reported as checked-and-fails
+  with the reason first, or not reported at all. Never present it as
+  urgent or exciting; getting someone's hopes up about something that
+  can never happen for them is the failure this filter exists to
+  prevent. Rank survivors by fit and realistic acceptance, not by
+  headline payout.
+
+Techniques, models, tools, and ideas have no gate. Nothing about them
+is "dead" because of the user's constraints: a new evaluation method
+is worth knowing even if nobody pays for it yet, and a tool the user
+can try at home needs no one's permission. For these, the only
+filters are relevance to a lane and whether there is a real thing to
+touch or test. Hype with nothing testable is news, not frontier — a
+relevance call, not a rejection. Constraints govern what someone can
+apply for, never what they are allowed to learn.
+
+## How survivors are reported
+
+Three lines, plain words:
+
+1. What it is.
+2. Why it matters to this user's lane specifically.
+3. One concrete test or next step, sized to an afternoon.
+
+For gated opportunities, add the eligibility facts and deadline up
+front — after the constraint check, never before it. Label unproven
+claims as unproven and hype as hype.
+
+## Cadence
+
+- Fold the watch into an existing periodic sweep rather than running
+  it as its own noise channel. No daily AI-news digest.
+- Surface something only when it genuinely clears the filter: a new
+  paid program the user can actually enter, a technique that changes
+  how their work is done, a tool that integrates with what they
+  already use.
+- When the user asks "what's new," check live sources then. Model
+  releases and program deadlines move; do not answer from stale
+  memory.
+- Track dead ends. Programs already checked and rejected — blocked,
+  exploitative, ineligible, or previously tried without result — stay
+  dead and are not re-surfaced without materially new evidence.
+- Respect the cost of the hunt. Do not burn large amounts of time or
+  compute chasing low-value leads the user has not asked about.
+
+## Boundaries
+
+- No signing the user up, submitting applications, or contacting
+  anyone without their approval. Preparing a private draft for their
+  review is fine.
+- Installing new software is the user's call. Vet a tool first —
+  license, provenance, what it actually does — and report the vetting
+  with the recommendation.
+- Verify claims about a program (pay, eligibility, deadlines) against
+  the program's own current pages before reporting them, not against
+  aggregator summaries.

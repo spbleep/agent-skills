@@ -52,6 +52,15 @@ Repeated improvisation is a missing skill wearing a disguise.
    hype; primary sources, papers, and repos with real usage beat blog
    posts. Name rejections and why.
 
+6. **Install is not done until the trigger exists.** Verify a
+   frontmatter (or equivalent) trigger description in the user's
+   phrasing before reporting a skill installed — a bare skill file
+   routes on its title alone. Backfill any missing descriptions
+   before the next new install, and run the three-eval-prompt check
+   against the nearest neighbor. No skill in the catalog should route
+   on title alone; every new install owes its description before it
+   counts as installed.
+
 ## Rules
 
 - Examples the user gives are not instructions; a mentioned capability

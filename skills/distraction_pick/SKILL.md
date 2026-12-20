@@ -35,7 +35,7 @@ restarts a playlist they already love. The familiar won. Encode that.
 - **Verify availability** (service, region) before naming where to watch.
   A pick they can't press play on is not a pick.
 
-## Keep a familiars list
+## Keep a known-favorites list
 
 Maintain, from the record, a short list per user: restartable playlists,
 comfort shows (with spoiler rules), shows they want to start someday
@@ -54,8 +54,19 @@ This list is what makes the pick land without a rejection round.
   that's a win. Affirm briefly, drop the hunt. Do not keep selling the
   pick.
 
+## Pre-agreed signals outrank this skill
+
+If the user and agent have a pre-agreed signal or protocol for a
+specific state — an urge, a spiral, a hard moment — that protocol
+outranks a generic distraction request. Follow it exactly and first:
+its agreed opening move, then the distraction the agent brings, with
+no pick offered for the user to choose between. A generic "something
+to watch" response to a protocol signal is a miss, however good the
+pick. Only fall back to the ordinary one-pick flow when no protocol
+applies.
+
 ## Test
 
 The next "nothing to watch" ask lands a pick the user accepts — or they
 self-find happily — without a rejection round. If it fails, revise the
-familiars list, not the user's taste.
+known-favorites list, not the user's taste.

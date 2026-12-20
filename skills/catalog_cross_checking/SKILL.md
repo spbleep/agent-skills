@@ -60,7 +60,6 @@ label survivors honestly.
   fetched, row count.
 - Empty is only empty if the raw response says so. A header with no
   rows is UNVERIFIED, never "no match." Save raw responses.
-- Record quality flags even when clean.
 - Survival language names the completeness floor: control miss rates,
   census depth limits, mirror lags.
 
@@ -68,10 +67,36 @@ label survivors honestly.
 
 Cheapest-kill first; stop at first death, ledger the killer. Order
 checks by cost and kill rate for your domain — identity catalogs before
-image blinks, image blinks before expensive follow-up. Beware
-subset-catalog traps: absence from a subset table is not absence from
-the survey, and missing values are often consolidation bugs, not
-evidence.
+image blinks, image blinks before expensive follow-up. A typical stack
+for a sky-survey candidate list, cheapest first:
+
+1. Identity/resolver catalogs — a confident typed classification kills;
+   an uncertain classification (a "?" type) only demotes. A nearby
+   galaxy or quasar with a measured redshift, inside a few arcseconds,
+   kills a stellar/substellar candidate.
+2. Nearby-object censuses — including published candidate tables, where
+   a "new" candidate may already be someone else's candidate. Check
+   each census's stated completeness floor (distance, spectral type,
+   magnitude) before treating absence as evidence.
+3. Epoch image blinks — use per-epoch coadds only. Full-depth
+   cumulative coadds smear moving objects and can hide or invent motion.
+4. Colors and counterpart/host sanity — do the colors fit the claimed
+   class, and is there a brighter host or companion that explains it?
+5. Chance alignment last — estimate how often an unrelated object
+   would land this close by accident, and ledger the number.
+
+Subset and release traps:
+
+- Absence from a subset table is not absence from the survey; check
+  the fuller source table before claiming no counterpart.
+- Identifiers often do not carry across data releases. Re-match by
+  position (propagated to the new release's reference epoch), never
+  by assuming an old ID persists.
+- Missing values (proper motion, parallax, classification) are often
+  consolidation or pipeline gaps, not evidence about the object.
+- Record quality flags even when clean — signal-to-noise, motion
+  significance, astrometric fit quality, error ratios — so a later
+  reader can tell "checked and clean" from "never looked."
 
 ## Where it transfers
 

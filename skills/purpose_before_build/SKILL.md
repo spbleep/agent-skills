@@ -64,6 +64,20 @@ description: Use before creating any document, artifact, project, or collaborati
   once, own it in one line, and carry on with the work the user
   actually asked for.
 
+## Purpose confirmed is not format confirmed
+
+- A confirmed purpose does not confirm size, format, or pacing. The
+  user can want the work and still be overwhelmed by a multi-part
+  document delivering all of it at once.
+- Default to step one, in the conversation, in plain words: explain
+  what each piece means and why it matters before asking the user to
+  do anything. Wait for them before step two.
+- A full document, if one exists, is backup reference only — never
+  homework, never the assignment. Expand it only at the user's pace
+  or on their explicit ask.
+- If a delivery lands as too much, shrink the format before
+  questioning the purpose; the purpose was probably right.
+
 ## Alternatives for better results
 
 - Ask which single outcome would make the work worth doing, and build

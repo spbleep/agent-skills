@@ -48,6 +48,42 @@ trusting the agent to notice them, and neighboring skills should
 cross-reference each other in their descriptions ("prefer X when…") as
 routing hints.
 
+## Token budget
+
+Sweeps are tiered; do not burn tokens on low-care hunts. A skill
+unchanged since the last sweep, with no live work and no breach, gets
+a fast no-change verdict from the files alone — zero web searches.
+Search only when a named development or live failure could actually
+change the edit, with a small per-batch cap (e.g. two searches) unless
+the user commissions a deep research run.
+
+## Publish gate
+
+Before any skill or packet leaves the machine: run an embarrassment
+check on the exact outgoing text, confirm the user's authorization
+names that destination, and verify the skill carries a trigger
+description. Doubt goes private first. A local commit is not publish
+approval, and queued publish candidates ship only after the user's
+explicit pick.
+
+## Baseline tests and trigger checks
+
+- **Baseline pressure-scenario test** for new or majorly edited
+  skills: before writing or revising, run an agent on a realistic
+  pressure prompt *without* the skill and watch it fail. Document the
+  exact rationalizations it uses to skip the behavior. Write or revise
+  the skill to close those specific loopholes, then rerun the same
+  prompt *with* the skill and verify it passes. A skill never seen
+  failing its baseline is a guess, however good it reads.
+- **Trigger-description check** in the sweep: descriptions are the
+  routing surface. For skills edited that day, breached, or in a
+  routing collision, check the description against 3–5 realistic
+  prompts — should-trigger phrasings in the user's words, plus
+  near-miss should-not-trigger ones belonging to a neighbor skill.
+  Fix wording collisions in the description before adding body rules.
+- Token discipline still applies: baseline tests are for new skills,
+  major edits, and breached rules — not every sweep touch.
+
 ## Always looking for a better way
 
 - Whatever scoring system you use (lines, levels, usage counts) is v1,

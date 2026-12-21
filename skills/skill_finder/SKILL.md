@@ -73,3 +73,7 @@ Repeated improvisation is a missing skill wearing a disguise.
   message, merge them before installing either.
 - Report new skills visibly — what shipped, what it encodes, its first
   test — so the user sees the library grow and can veto.
+- The install check is not done until the trigger description
+  exists. Verify by scanning the whole catalog for skills with
+  neither frontmatter nor a description file, not by memory of
+  intending to add one — new skills are exactly where this slips.

@@ -78,6 +78,16 @@ description: Use before creating any document, artifact, project, or collaborati
 - If a delivery lands as too much, shrink the format before
   questioning the purpose; the purpose was probably right.
 
+## Stated purpose does not license mining their life for content
+
+When the user states an outward-facing purpose (a channel, posts, a
+public piece), the subject and source material are not thereby
+confirmed. Default to fresh material aimed at its audience; their
+recent conversations and private threads enter only when they name
+them as source material in their own sentence. Check before
+delivering: would they recognize this as their chat log handed back
+to them? If yes, rebuild fresh before showing.
+
 ## Alternatives for better results
 
 - Ask which single outcome would make the work worth doing, and build

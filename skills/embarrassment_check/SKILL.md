@@ -64,7 +64,9 @@ the agent sends anything on their behalf.
   fact. Keep the report private and outside the publish packet —
   publishing it would undo the scrub. Before any upload, verify the
   packet contains only the scrubbed work and its intended supporting
-  files, nothing else.
+  files, nothing else. Internal reports and drafts that sit beside
+  publishable files get the same private-only status — a sync guard
+  is a backstop, not a substitute for the rule.
 - Reality gate before public gate: new methods and findings that
   pass this check may go public; raw ideas and unvetted material
   stay private until the user says otherwise.

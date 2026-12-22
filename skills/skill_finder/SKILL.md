@@ -77,3 +77,6 @@ Repeated improvisation is a missing skill wearing a disguise.
   exists. Verify by scanning the whole catalog for skills with
   neither frontmatter nor a description file, not by memory of
   intending to add one — new skills are exactly where this slips.
+  Run the scan in the same turn as the install, and in any later
+  sweep check the newest skill first: a skill born from a live
+  failure is the one most likely to skip its own trigger.

@@ -103,3 +103,14 @@ explicit pick.
   with a first test.
 - Report changes visibly so the user sees the library move — and say
   plainly when a skill got demoted or deleted, and why.
+
+## Breach ledger
+
+Breach watch only works if the count is written down. Keep a
+ledger in the manager skill itself: one short entry per breach
+naming the skill, what rule failed in practice, and the running
+count for that rule. Two breaches of the same rule trigger
+trigger/boundary repair before any further level-up edit to that
+skill — line counts rising while a rule keeps failing is the
+failure mode this prevents. Keep entries to the count and the
+rule; the full story belongs in the sweep log, not here.

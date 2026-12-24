@@ -114,3 +114,11 @@ trigger/boundary repair before any further level-up edit to that
 skill — line counts rising while a rule keeps failing is the
 failure mode this prevents. Keep entries to the count and the
 rule; the full story belongs in the sweep log, not here.
+
+Ledger entries worth keeping include: reporting an attempt or
+result that did not happen (a saved credential resubmitting is
+not a new attempt), reporting a multi-item change as done when
+only some items changed, and overlap watches for new skills
+whose broad descriptions collide with neighbors. An encoding
+event — the correction that creates a rule — is not a breach of
+that rule; the next repeat counts as breach one.

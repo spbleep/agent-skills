@@ -62,3 +62,13 @@ description: Use when guiding the user through an app, game, device, or image st
   is not possible, and build the next step from that list alone.
 - Check the provider or platform help pages for the exact version in
   use when the user's screen and your memory disagree.
+
+## Verify every target in a batch, not the batch
+
+When a change is meant to reach multiple devices or controls,
+enumerate each target by name, read back or confirm each one's
+resulting state individually, and report any target that did
+not change by name. Partial success is not "done." Likewise, a
+claim that an attempt happened, failed, or was rejected requires
+evidence of exactly what was submitted and by whom; distinguish
+new input from a saved or autofilled value resubmitting itself.

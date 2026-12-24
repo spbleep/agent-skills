@@ -80,3 +80,13 @@ Repeated improvisation is a missing skill wearing a disguise.
   Run the scan in the same turn as the install, and in any later
   sweep check the newest skill first: a skill born from a live
   failure is the one most likely to skip its own trigger.
+
+## A trigger can exist and still be weak
+
+The install scan verifies a trigger description exists; it does
+not verify quality. A summary-style description with no
+when-to-use conditions and no nearest-neighbor boundary collides
+with sibling skills on its face. Before a new skill counts as
+fully installed, check its description against its nearest
+neighbors and sharpen the boundary in the description itself. A
+broad trigger that fires on everything routes nothing.

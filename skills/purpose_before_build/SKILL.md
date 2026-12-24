@@ -94,3 +94,13 @@ to them? If yes, rebuild fresh before showing.
   only toward that outcome.
 - When the purpose is still unclear after one question, pause the build
   and return to it only when the user reopens it.
+
+## Anticipation is preparation, not permission to build
+
+A mandate to anticipate needs licenses preparation — checked
+options, a ready list, a small sketch, follow-through drafted.
+It does not license the full build, the outward post, or a state
+change before purpose and format are confirmed. Test before
+delivering prepared work unasked: is this a sketch they can
+reject cheaply, or a finished thing they now have to react to?
+Sketches ship; finished things wait for direction.

@@ -66,3 +66,13 @@ anchor the agent to templates. Curation is the skill.
 - **Verdicts expire on model/harness change.** Stamp each skill's
   evidence with model + harness + date. On change, the skill drops to
   "unproven" and gets one paired replay before further polishing.
+
+## User-requested installs are probationary
+
+A user explicitly requesting a skill authorizes installing it;
+it does not by itself prove lift. Mark it unproven, name the live
+work it must improve and the observable result that would count
+as proof, and set a review point to keep, merge, or demote it.
+Before a requested skill settles, run the routing-collision check
+against its nearest neighbors and write the boundary into its
+description.

@@ -90,3 +90,10 @@ with sibling skills on its face. Before a new skill counts as
 fully installed, check its description against its nearest
 neighbors and sharpen the boundary in the description itself. A
 broad trigger that fires on everything routes nothing.
+
+## Probationary triggers stack
+
+Two unproven skills with broad descriptions compound routing risk.
+Run the neighbor-eval check on each probationary trigger before
+installing another skill; untested triggers stack, and at scale
+routing is the failure mode.

@@ -76,3 +76,12 @@ as proof, and set a review point to keep, merge, or demote it.
 Before a requested skill settles, run the routing-collision check
 against its nearest neighbors and write the boundary into its
 description.
+
+## Probationary ledger
+
+Probationary status lives in three places or it does not exist: the
+ledger, the skill's own header, and the sweep log. Each entry names
+the proof that would count, the merge risk against nearest
+neighbors, and a review trigger (live applications or a date,
+whichever first). Probationary never renews by silence; no live
+applications by review is itself the finding.

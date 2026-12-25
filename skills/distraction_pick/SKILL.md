@@ -70,3 +70,13 @@ applies.
 The next "nothing to watch" ask lands a pick the user accepts — or they
 self-find happily — without a rejection round. If it fails, revise the
 known-favorites list, not the user's taste.
+
+## State intensity is a filter
+
+When the user names a state with intensity, match that intensity
+before familiarity — a familiar favorite at the wrong intensity is a
+wrong pick. Media linked to the person the distress is about is out
+for that request however recently mentioned. Verify the pick is
+playable now, including an active playback device. If nothing known
+matches the named intensity, say so and keep digging rather than
+sending the nearest familiar.

@@ -122,3 +122,10 @@ only some items changed, and overlap watches for new skills
 whose broad descriptions collide with neighbors. An encoding
 event — the correction that creates a rule — is not a breach of
 that rule; the next repeat counts as breach one.
+
+When a banned phrase keeps breaching a judgment-based scan, replace
+judgment with mechanism: a literal pre-send string check on every
+draft, first sentence checked separately, delete on hit rather than
+softening. Likewise, a new skill born from a failure can breach its
+own rule the same day — log that as breach one, not as proof the
+skill works.

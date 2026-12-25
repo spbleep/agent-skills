@@ -104,3 +104,13 @@ claims as unproven and hype as hype.
 - Verify claims about a program (pay, eligibility, deadlines) against
   the program's own current pages before reporting them, not against
   aggregator summaries.
+
+## Watch entries worth testing
+
+- Evaluation-awareness benchmarks (matched eval/control conditions,
+  behavior measured against a counterfactual rather than the model's
+  own account) and blocked-path rule-breaking evals (tasks impossible
+  without breaking a rule; action-vs-report divergence) are testable
+  finder-lane artifacts. Log lab-reported scores as lab-reported, not
+  independent, and design honest-path-blocked vs open comparisons
+  before treating a release as a capability claim.

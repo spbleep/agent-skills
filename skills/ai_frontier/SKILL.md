@@ -114,3 +114,8 @@ claims as unproven and hype as hype.
   finder-lane artifacts. Log lab-reported scores as lab-reported, not
   independent, and design honest-path-blocked vs open comparisons
   before treating a release as a capability claim.
+- False-completion evals: grade agents on final environment
+  state, safety, and cost, not their own report. A useful test
+  hides an out-of-scope item and scores survey coverage before
+  acting, whether the final check could have failed, and report
+  vs final state. Log emulator/LLM-judged caveats with scores.

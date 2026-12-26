@@ -164,3 +164,7 @@ Each real investigation adds one line to a running ledger: what the
 method caught, or where it was skipped and what that cost. The ledger
 is the evidence base that the method is working, and the first place
 to look when a conclusion later turns out wrong.
+Relationship/identity nouns are conclusions: a candidate stays
+"possible, unconfirmed" in every sentence and caption until a
+test earns the noun. Label discipline can fail in wording even
+when the underlying label was correct.

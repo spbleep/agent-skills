@@ -104,3 +104,8 @@ change before purpose and format are confirmed. Test before
 delivering prepared work unasked: is this a sketch they can
 reject cheaply, or a finished thing they now have to react to?
 Sketches ship; finished things wait for direction.
+Refined: when a user explicitly invites unasked builds and
+brainstorming, the dividing test is cost of rejection, not
+finished vs sketch. A finished build ships if ignoring it costs
+nothing (reversible, no homework, no spend/publish); sketch-first
+still governs sensitive, outward-facing, or homework-shaped work.

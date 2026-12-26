@@ -80,3 +80,7 @@ for that request however recently mentioned. Verify the pick is
 playable now, including an active playback device. If nothing known
 matches the named intensity, say so and keep digging rather than
 sending the nearest familiar.
+- Log proven intensity matches: when a pick lands at a named
+  intensity, record it as a verified candidate for that state,
+  and re-verify an active playback device before reusing it —
+  a proven track that cannot play now is not yet a pick.

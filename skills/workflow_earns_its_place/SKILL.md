@@ -85,3 +85,7 @@ the proof that would count, the merge risk against nearest
 neighbors, and a review trigger (live applications or a date,
 whichever first). Probationary never renews by silence; no live
 applications by review is itself the finding.
+Evidence tally: a live application counts toward probation only
+if logged the same day (date, case, outcome) with the running
+count carried in the ledger. Unlogged applications do not
+count, however well remembered at review time.

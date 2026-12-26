@@ -129,3 +129,7 @@ draft, first sentence checked separately, delete on hit rather than
 softening. Likewise, a new skill born from a failure can breach its
 own rule the same day — log that as breach one, not as proof the
 skill works.
+Count breaches of known rules in the ledger the same day, and
+log clean days too — a probationary review should judge from
+the tally, not reconstructed memory. One clean day after a
+breach is evidence a mechanism is working, not proof.

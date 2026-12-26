@@ -102,3 +102,7 @@ however well-timed it feels.
   words are the specification; a menu mid-distress is load; defending
   effort spikes the weather) is what future reads calibrate from.
   Never invent a read for a day the user has not described.
+- Meet joy at the user's volume instead of dampening it into a
+  summary; on urge/distress nights one intensity-matched job
+  beats a waiting-out plan. Inference from a fragment and
+  counterargument to a felt truth both spike the weather.

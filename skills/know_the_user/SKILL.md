@@ -88,3 +88,7 @@ How the map is written matters as much as what it holds:
   user's say-so.
 - "I'm not sure" and "don't want to answer" are complete answers. Park
   the gap, no pressing, no guilt.
+- System absence is not a gap in the user: a connector returning
+  nothing is a fact about the system. Label it a system gap and
+  file the user's reported fact as known instead of asking them
+  to re-prove it.

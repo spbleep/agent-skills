@@ -72,3 +72,12 @@ not change by name. Partial success is not "done." Likewise, a
 claim that an attempt happened, failed, or was rejected requires
 evidence of exactly what was submitted and by whom; distinguish
 new input from a saved or autofilled value resubmitting itself.
+
+## Absent control or app
+
+When the user's screen shows the expected app or control is not
+there, stop menu-hunting after one verified absence check.
+Verify availability for the exact model/OS from a current source
+and report absent-vs-hidden plainly. For file installs, confirm
+the filename/extension state visible on screen before the
+install tap.

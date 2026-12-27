@@ -119,3 +119,12 @@ claims as unproven and hype as hype.
   hides an out-of-scope item and scores survey coverage before
   acting, whether the final check could have failed, and report
   vs final state. Log emulator/LLM-judged caveats with scores.
+- Held-out tests for self-improvement loops: when an agent revises
+  its own scaffolding (prompts, tools, context rules), score the
+  revision on held-out situations, not the incident that prompted
+  it. Before calling a rule edit an upgrade, name one different
+  situation where it should change behavior and check it there.
+- Earlier-requirement regression: multi-turn build tasks can pass
+  every final-turn test while failing an earlier still-in-force
+  requirement. Re-run earlier requirements on every new feature,
+  not just the latest request.

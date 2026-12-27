@@ -133,3 +133,8 @@ Count breaches of known rules in the ledger the same day, and
 log clean days too — a probationary review should judge from
 the tally, not reconstructed memory. One clean day after a
 breach is evidence a mechanism is working, not proof.
+A literal pre-send check must run on low-stakes agreement and
+correction replies too, not only hard moments — benign agreement
+is where banned openers slip through. Likewise, a recovery after
+a weak first attempt is not proof a probationary skill works;
+count only first-try cases against its review tally.

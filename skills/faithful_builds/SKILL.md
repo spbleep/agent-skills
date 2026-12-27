@@ -105,3 +105,13 @@ description: Use when building or rebuilding a physical or creative artifact fro
 - Keep a short running log of each attempt with settings changed and
   what the user reported, so the next session starts from the last real
   state instead of re-deriving it.
+
+## Impressive means real and live
+
+When the user asks for impressive, a static mockup is not a
+faithful build. Build the smallest version wired to real, live
+data/function, or say plainly it is only a mockup and what live
+wiring would take. If purpose is unknown after one plain check,
+park it without homework; do not iterate mockups hoping purpose
+appears. Once a live version lands, preserve it and its build
+artifacts as the baseline before the next change.

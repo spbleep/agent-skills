@@ -106,3 +106,6 @@ however well-timed it feels.
   summary; on urge/distress nights one intensity-matched job
   beats a waiting-out plan. Inference from a fragment and
   counterargument to a felt truth both spike the weather.
+- Purpose-unknown builds get parked, not mocked up; when the user
+  reopens a lane with a quality bar, build the real live thing.
+  Belief in the user's report comes before analysis.

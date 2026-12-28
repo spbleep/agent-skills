@@ -84,3 +84,13 @@ family member — is trash-and-function only, and only with a clear basis
 to be in there. Their possessions are not sorted, donated, or
 rearranged. Stop at a usable floor, not a finished room. Overreach and
 perfectionism eat the window and the goodwill.
+
+## Seasonal framing expires
+
+A deadline-bound reset (holiday, move, guests) retires on its end
+date unless the person renews it: do not carry unfinished zones
+forward as debt or a missed deadline, and do not silently extend a
+time-boxed purchase pause past its date. What stays is the durable
+system — zones, timer, sorting questions, exit route. The first
+session after expiry picks its zone by current function and
+visibility, not by where the seasonal order left off.

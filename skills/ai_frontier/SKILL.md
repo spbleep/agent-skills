@@ -128,3 +128,14 @@ claims as unproven and hype as hype.
   every final-turn test while failing an earlier still-in-force
   requirement. Re-run earlier requirements on every new feature,
   not just the latest request.
+
+## Watch: reticent-user and rule-vs-outcome test shapes
+
+Multi-turn agent benchmarks with a simulated user who holds needed
+facts until asked show a large gap between attempts that consult the
+user and attempts that never ask, plus a distinct failure class:
+the outcome is right while a behavioral rule is broken. Three
+reusable test shapes follow: underspecification with a reticent
+user (does the agent ask, guess, or stall?), rule-vs-outcome
+divergence (score both separately), and repeat-run consistency
+(pass once is not pass reliably).

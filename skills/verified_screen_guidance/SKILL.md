@@ -81,3 +81,14 @@ Verify availability for the exact model/OS from a current source
 and report absent-vs-hidden plainly. For file installs, confirm
 the filename/extension state visible on screen before the
 install tap.
+
+## Two more checks
+
+- State any file-preparation step (such as restoring a missing
+  extension) in the same message that sends the file, before the
+  picker is opened. Warning after the picker fails costs a full
+  retry cycle an upfront line prevents.
+- After one correction on the same diagram or photo, an external
+  check is mandatory before re-asserting what a step means. The
+  person's observation of the physical object outranks a second
+  reading of the same image.

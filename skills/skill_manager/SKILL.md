@@ -138,3 +138,15 @@ correction replies too, not only hard moments — benign agreement
 is where banned openers slip through. Likewise, a recovery after
 a weak first attempt is not proof a probationary skill works;
 count only first-try cases against its review tally.
+
+## Routing evals and layer skills
+
+Score routing with should-fire and near-miss prompts judged from
+descriptions. Layer skills — ones meant to co-fire alongside a
+domain skill rather than win as primary — declare that status in
+their descriptions and are scored on co-firing correctly, with
+near-misses still routing to the neighbor. Scoring a layer skill
+as primary manufactures a failure and invites a boundary rewrite
+that breaks the layering. Keep a dated audit snapshot (firing
+count, archived count, routing baseline, next review dates) as the
+single current-state record, superseding older catalog counts.

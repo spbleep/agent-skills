@@ -115,3 +115,14 @@ wiring would take. If purpose is unknown after one plain check,
 park it without homework; do not iterate mockups hoping purpose
 appears. Once a live version lands, preserve it and its build
 artifacts as the baseline before the next change.
+
+## Inventory before build claims
+
+Before proposing a build from owned parts or media, or asking the
+person to supply a photo or part, search the record, media library,
+and actual inventory first. Name verified types and quantities, not
+just category presence: "extras exist" is not feasibility, and
+"need a photo" is not proof none is held. If the right pieces or
+media are not verified, say the build is unproven and ask only for
+the specific missing item. The owner's inventory judgment overrides
+an optimistic build claim.

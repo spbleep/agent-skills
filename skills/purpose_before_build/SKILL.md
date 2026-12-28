@@ -117,3 +117,14 @@ not bounce the purpose question back and do not answer with a
 menu of ideas. Give one ripe pick with its purpose named in
 plain words (money / portfolio / play) and the first micro-step
 attached, so rejecting it is cheap and correctable.
+
+## Format is part of the build decision
+
+Purpose confirmed is not format confirmed. For builds,
+presentations, and multi-part deliveries, match the format the
+person demonstrably takes in — for a visual-first user, a detailed
+visual, card, or diagram with the detail inside it, and any long
+document as backup reference only, never the delivery. Visual is
+not dumbed-down: keep the specifics, structure, and numbers,
+rendered so they can be seen at once. This does not turn casual
+replies into cards.

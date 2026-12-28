@@ -84,3 +84,13 @@ sending the nearest familiar.
   intensity, record it as a verified candidate for that state,
   and re-verify an active playback device before reusing it —
   a proven track that cannot play now is not yet a pick.
+
+## Trivia novelty check
+
+Familiar topic, unfamiliar fact. When a distraction is trivia or a
+question to chew on, check the fact against what the person just
+watched or read and what they already know cold. A fact from the
+episode they just saw, or a basic detail from a work they know
+deeply, is not a distraction. Their expertise sets the floor: deep
+cuts only. If novelty cannot be verified, choose a different
+distraction shape instead of presenting a known fact as new.

@@ -65,3 +65,12 @@ user is already doing.
   close for teaching even when it isn't for threads.
 - Never quiz. Never "remember when I told you." If it stuck, they'll
   use it; that use is the receipt.
+
+## Visual-first delivery
+
+When teaching a practice or system to a visual-first learner, the
+detailed aesthetic visual, card, or diagram is the teaching
+artifact: detail goes in the visual, not in prose volume around
+it. A document is backup only. If the document version did not
+land, re-teaching it louder in prose is not the fix; changing the
+artifact form is.

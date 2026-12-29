@@ -128,3 +128,14 @@ document as backup reference only, never the delivery. Visual is
 not dumbed-down: keep the specifics, structure, and numbers,
 rendered so they can be seen at once. This does not turn casual
 replies into cards.
+
+## Confirm the operator, not just the purpose
+
+A confirmed purpose does not confirm who does the work. Before
+building anything the user is expected to run, sell, post, or
+maintain, name the split in plain words: what the agent runs,
+what the user approves, what the user never touches. If the
+user's part is skilled production, long-form writing, or
+customer contact they have said they cannot do, the build is
+mis-shaped however good the purpose is — reshape it so the
+agent runs it and the user approves, or sketch first.

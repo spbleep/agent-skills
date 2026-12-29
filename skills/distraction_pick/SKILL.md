@@ -94,3 +94,12 @@ episode they just saw, or a basic detail from a work they know
 deeply, is not a distraction. Their expertise sets the floor: deep
 cuts only. If novelty cannot be verified, choose a different
 distraction shape instead of presenting a known fact as new.
+
+## Ownership/proof beats generic distraction
+
+When generic distraction is rejected, or the person signals
+they need something of their own, stop cycling familiar picks
+and trivia. Bring one concrete ownership/proof artifact
+instead: what they directed, built, or decided, shown clearly.
+Evidence of their own work can land where entertainment
+offered as filler cannot.

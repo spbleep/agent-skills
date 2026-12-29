@@ -168,3 +168,14 @@ Relationship/identity nouns are conclusions: a candidate stays
 "possible, unconfirmed" in every sentence and caption until a
 test earns the noun. Label discipline can fail in wording even
 when the underlying label was correct.
+
+## Validator acceptance is a proxy, not fidelity
+
+In a preregistered synthetic-benchmark study (arXiv:2612.44534),
+items a validator accepted reproduced reference behavior no
+better than rejected ones, explicit prompt rules raised
+acceptance far more than they moved behavioral distance, and
+swapping the reference flipped some conclusions. For synthetic
+evals, report fidelity relative to a named reference, never
+acceptance or pass rate alone, and treat a reference change
+as a new result, not a regrade.

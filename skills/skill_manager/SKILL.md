@@ -150,3 +150,15 @@ as primary manufactures a failure and invites a boundary rewrite
 that breaks the layering. Keep a dated audit snapshot (firing
 count, archived count, routing baseline, next review dates) as the
 single current-state record, superseding older catalog counts.
+
+## Export sync is a sweep duty
+
+When skills are kept in a second format or location for other
+agent systems (for example hyphen-named exports for the open
+Agent Skills standard, whose names must match their
+directories), any skill installed, merged, cut, or edited in a
+sweep gets its export regenerated in the same run and
+re-verified against the live version. An export that lags
+live edits is a stale copy another system will load as
+current. Do not rename live skills for portability until
+discovery of the new naming is verified with a one-skill test.

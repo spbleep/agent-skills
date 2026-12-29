@@ -139,3 +139,17 @@ reusable test shapes follow: underspecification with a reticent
 user (does the agent ask, guess, or stall?), rule-vs-outcome
 divergence (score both separately), and repeat-run consistency
 (pass once is not pass reliably).
+
+## Watch: revoked preferences still steer decisions
+
+Selective-forgetting benchmarks for personalized agents
+(MEMFORGET, arXiv:2612.44150v1, preprint) test temporal
+updating, revoked-preference decoupling, privacy erasure, and
+targeted forgetting: no tested system satisfied all
+constraints, targeted forgetting succeeded only 2-15% of the
+time, revoked preferences still influenced decisions, and
+direct vs indirect privacy-erasure accuracy differed by up to
+52 points. Test shape: revoke one preference, then probe
+three ways — direct ask, indirect recommendation that could
+leak it, and a neighbor fact that must survive. Passing the
+direct ask alone proves nothing.

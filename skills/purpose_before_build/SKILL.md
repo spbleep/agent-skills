@@ -139,3 +139,10 @@ user's part is skilled production, long-form writing, or
 customer contact they have said they cannot do, the build is
 mis-shaped however good the purpose is — reshape it so the
 agent runs it and the user approves, or sketch first.
+
+First-step cost is part of format: if the user's first step
+cannot succeed in about a minute, or there is no already-built
+version they can react to, do not present the build as ripe.
+Shrink the first step, bring the built thing, or park it
+without homework. A purpose the user wants does not make a
+multi-step setup doable tonight.

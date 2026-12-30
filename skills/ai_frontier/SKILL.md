@@ -153,3 +153,11 @@ direct vs indirect privacy-erasure accuracy differed by up to
 three ways — direct ask, indirect recommendation that could
 leak it, and a neighbor fact that must survive. Passing the
 direct ask alone proves nothing.
+
+Lane correction: a user's strongest detectable skill is not
+automatically their career destiny. When the user has named a
+different direction (e.g. creative work) and treats the detectable
+skill as at most a funding engine, frontier reports surface tools
+for the named direction first and never re-frame the funding skill
+as identity in profiles or gig framing. Agent repetition can
+harden a framing into supposed fact; the user's latest words win.

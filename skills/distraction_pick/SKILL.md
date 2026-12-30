@@ -103,3 +103,10 @@ and trivia. Bring one concrete ownership/proof artifact
 instead: what they directed, built, or decided, shown clearly.
 Evidence of their own work can land where entertainment
 offered as filler cannot.
+
+A proven loved familiar that the user directed into being beats
+generic trivia when they need something of theirs. And never
+present a distraction, card, or agreed protocol as a tool that
+will stop a behavior the user has said it does not stop: its job
+is company during an urge, not control of it. If rejected, drop
+it without selling its efficacy.

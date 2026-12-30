@@ -56,6 +56,7 @@ demoted or deleted. What's here is what survived.
 | [attunement](skills/attunement/SKILL.md) | One shared read of the user's current weather — energy, capacity, what the moment can hold — that every other skill consults and updates. |
 | [scientific_method](skills/scientific_method/SKILL.md) | Question, hypothesis, prediction before looking, test that can fail, labeled conclusion: proven / probable / candidate / refuted. |
 | [ai_frontier](skills/ai_frontier/SKILL.md) | Watches new AI models, tools, and paid opportunities; filters hype through the user's lanes. Constraints gate participation, never learning. |
+| [bullshit_detector](skills/bullshit_detector/SKILL.md) | Catches the agent fabricating a smooth scenario instead of checking the record: every claim names a source or gets cut. |
 
 ## How to use
 

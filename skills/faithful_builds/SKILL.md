@@ -126,3 +126,11 @@ just category presence: "extras exist" is not feasibility, and
 media are not verified, say the build is unproven and ask only for
 the specific missing item. The owner's inventory judgment overrides
 an optimistic build claim.
+
+Loved live builds: when improving a build that holds named
+entities or accumulated state, migrate that state into the new
+version; never regenerate it fresh. A rebuild that resets the
+inhabitants destroys the thing the user loved even if every
+feature improves. Keep the loved baseline restorable, but prune
+intermediate versions once a version lands — baseline + current
+is the archive, not every attempt.

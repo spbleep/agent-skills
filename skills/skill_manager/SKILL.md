@@ -162,3 +162,13 @@ re-verified against the live version. An export that lags
 live edits is a stale copy another system will load as
 current. Do not rename live skills for portability until
 discovery of the new naming is verified with a one-skill test.
+
+One-skill naming test, partial result: a new skill created
+live with a standard-compliant hyphen name was discovered and
+listed in the catalog, so hyphen-directory discovery works;
+firing/routing remains unmeasured until a routing eval runs.
+New skills use the standard name from birth; renaming existing
+skills still waits on routing evidence plus the owner's
+decision. User-requested installs enter probationary, never
+keep by default, and health tooling must list them before
+regenerating counts.

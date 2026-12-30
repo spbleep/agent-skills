@@ -82,3 +82,11 @@ the agent sends anything on their behalf.
   art. Creative pieces are theirs to make raw; this check governs
   publishing and sending, not creating.
 - Run it on itself. A check that can't pass its own test doesn't ship.
+
+Two more test items: (1) world-mixing — does it connect a
+public/professional identity to a private one via handle, link,
+or bio line? Verify the account is the intended public one
+before posting. (2) persona/IP — does it put words in a real or
+deceased person's mouth, imply endorsement, or build on another
+rights-holder's IP? Work parked for that reason stays parked
+until explicitly reopened and re-checked.

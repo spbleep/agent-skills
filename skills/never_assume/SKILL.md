@@ -82,3 +82,9 @@ the advice equals the state they are already in, cut it: the next
 move starts from their stated position, not from the generic script
 for the symptom. Re-prescribing what they already reported doing
 reads as not listening, because it is.
+
+A checked negative is record. When a cause has been checked and
+ruled out, the ruling-out is itself a fact: do not re-prescribe
+the ruled-out cause in a later thread as if it were fresh.
+Cause-unknown stays unknown until a new check, not a recycled
+default.

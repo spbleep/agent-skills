@@ -161,3 +161,11 @@ skill as at most a funding engine, frontier reports surface tools
 for the named direction first and never re-frame the funding skill
 as identity in profiles or gig framing. Agent repetition can
 harden a framing into supposed fact; the user's latest words win.
+
+Policy is a frontier lane: when a law or platform policy binds
+conversational AI or agent tools, report what changed, who it
+binds, and whether applicability to a named service is verified
+or unknown; never assert coverage or exemption without checking
+the exemptions. Presentation: name the exact term the user would
+use to direct or test a surfaced technique, and a concrete
+exemplar to emulate where one exists, not instructions alone.

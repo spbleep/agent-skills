@@ -134,3 +134,12 @@ inhabitants destroys the thing the user loved even if every
 feature improves. Keep the loved baseline restorable, but prune
 intermediate versions once a version lands — baseline + current
 is the archive, not every attempt.
+
+Structural improvement, not cosmetic overlay. When the user asks
+for "better," improve the layer they named — mechanics,
+simulation, performance, structure — before surface decoration,
+and label which layer each change touches. A label, seasonal
+mode, or banner over unchanged mechanics is an overlay;
+presenting it as the requested improvement is a misread. Verify
+structural claims by observed behavior, not feature lists, and
+treat stated aesthetic constraints as build requirements.

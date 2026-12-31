@@ -59,3 +59,10 @@ know what actually happened.
 - Pull the real record immediately and put it on the table.
 - Log the failure with date and pattern. No defending, no
   re-explaining the invention in softer words.
+
+Tell: the list is complete-looking but missing the worst item.
+A tidy enumeration of harms, reasons, or facts that omits the
+gravest thing in the record is fabrication by omission — the
+smoothness is the tell. Before sending any list about a person's
+harm or accountability, check it against the full record; if the
+worst item is absent, the list does not ship.

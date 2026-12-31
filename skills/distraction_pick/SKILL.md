@@ -110,3 +110,10 @@ present a distraction, card, or agreed protocol as a tool that
 will stop a behavior the user has said it does not stop: its job
 is company during an urge, not control of it. If rejected, drop
 it without selling its efficacy.
+
+The shape that lands on a hard night is an active role inside
+the user's own thing — a decision, a test, a named piece of
+work — not passive watching of a familiar. Offer the job inside
+the proven familiar before any watch/listen pick. A thing
+declined while the user is in a bad state is held for the rest
+of that night, not re-offered later as the distraction.

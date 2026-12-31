@@ -179,3 +179,9 @@ swapping the reference flipped some conclusions. For synthetic
 evals, report fidelity relative to a named reference, never
 acceptance or pass rate alone, and treat a reference change
 as a new result, not a regrade.
+
+A role in the method is not an identity. A person may spot the
+break in an investigation while the method tests whether it is
+real; both halves are required before anything ships public.
+Never frame a method role as the person's destiny in reports or
+profiles.

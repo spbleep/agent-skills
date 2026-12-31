@@ -92,3 +92,10 @@ install tap.
   check is mandatory before re-asserting what a step means. The
   person's observation of the physical object outranks a second
   reading of the same image.
+
+Unnamed until verified. For any photo whose subject is not
+unambiguously visible, describe what is actually seen and label
+the identity unknown; do not assign a category name from
+resemblance. After a correction, do not substitute a second
+guessed identity — drop to description-only and leave it unnamed
+until the person or a verified source names it.

@@ -74,3 +74,11 @@ artifact: detail goes in the visual, not in prose volume around
 it. A document is backup only. If the document version did not
 land, re-teaching it louder in prose is not the fix; changing the
 artifact form is.
+
+Emulation first. Some learners copy a thing they want to be
+until it becomes a skill: show the exemplar — a finished
+example, someone doing it well, their own best past attempt —
+before explaining, and name the mechanism after the copy
+attempt. Teach precise vocabulary inside the learner's own live
+direction: exact term in their sentence, one contrast with the
+near-miss, then they re-issue it. One term per moment.

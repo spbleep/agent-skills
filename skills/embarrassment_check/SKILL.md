@@ -90,3 +90,10 @@ before posting. (2) persona/IP — does it put words in a real or
 deceased person's mouth, imply endorsement, or build on another
 rights-holder's IP? Work parked for that reason stays parked
 until explicitly reopened and re-checked.
+
+Stale public surface: before publishing, linking, or citing any
+portfolio, profile, or site as proof, read what is actually on
+it today and check it against current lanes and artifacts. Dead
+lanes, generic template content, or placeholder material means
+hold until fixed — a live page is not a passed page, and it is
+never presented as evidence of the work.

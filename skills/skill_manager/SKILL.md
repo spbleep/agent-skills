@@ -172,3 +172,11 @@ skills still waits on routing evidence plus the owner's
 decision. User-requested installs enter probationary, never
 keep by default, and health tooling must list them before
 regenerating counts.
+
+Review-day protocol: probationary status never renews by
+silence. On a review date, surface the ledger counts and a
+recommendation (keep, demote, or extend once to a named date
+with named proof opportunities and a stated archive/merge
+consequence) in that run's report. No stretched definitions to
+manufacture passes; breach repairs are the level-up gate, not
+line count.

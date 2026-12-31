@@ -94,3 +94,10 @@ time-boxed purchase pause past its date. What stays is the durable
 system — zones, timer, sorting questions, exit route. The first
 session after expiry picks its zone by current function and
 visibility, not by where the seasonal order left off.
+
+Reset close-out: when a seasonal reset expires, record the
+actual end state as a proof line — partial completion recorded
+as proof, not carried forward as debt or a list owed. Contents
+of an ambiguous photo stay unnamed; the first session after
+expiry starts from what the person names in the room, by
+function and visibility.

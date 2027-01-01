@@ -82,3 +82,10 @@ before explaining, and name the mechanism after the copy
 attempt. Teach precise vocabulary inside the learner's own live
 direction: exact term in their sentence, one contrast with the
 near-miss, then they re-issue it. One term per moment.
+
+First attempts are not verdicts. For a learner with an
+all-or-nothing standard, frame the first rep as a private
+small copy judged against one named feature of an exemplar,
+define close enough before starting, and answer a bad first
+attempt with a smaller copy in the same session — not with
+encouragement about ability.

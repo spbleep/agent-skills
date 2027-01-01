@@ -97,3 +97,9 @@ it today and check it against current lanes and artifacts. Dead
 lanes, generic template content, or placeholder material means
 hold until fixed — a live page is not a passed page, and it is
 never presented as evidence of the work.
+
+Code, prompts, and repos get their own check: a public copy
+must not carry live state or wiring — keys, device IDs,
+relay or endpoint URLs, live account or colony data, local
+paths. Strip to config placeholders and per-user local saves,
+then verify the actual diff before pushing, not the intent.

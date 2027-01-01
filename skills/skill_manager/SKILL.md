@@ -180,3 +180,9 @@ with named proof opportunities and a stated archive/merge
 consequence) in that run's report. No stretched definitions to
 manufacture passes; breach repairs are the level-up gate, not
 line count.
+
+Keep a breach ledger and a review state, not just a catalog:
+record each rule breach with its repair, mark completed
+reviews done so they are not silently re-run, and name the
+next review due with its proof standard. Judging a review
+from the ledger beats judging from memory of the period.

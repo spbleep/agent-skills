@@ -117,3 +117,10 @@ work — not passive watching of a familiar. Offer the job inside
 the proven familiar before any watch/listen pick. A thing
 declined while the user is in a bad state is held for the rest
 of that night, not re-offered later as the distraction.
+
+Retired picks stay retired: when the user says a once-proven
+distraction no longer works for the hard moment, stop
+bringing it as the answer (it may remain something they
+choose for themselves). Live-event picks are verified the
+same day at the primary source — artist, venue, organizer —
+never asserted from a secondary article.

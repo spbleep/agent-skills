@@ -88,3 +88,10 @@ ruled out, the ruling-out is itself a fact: do not re-prescribe
 the ruled-out cause in a later thread as if it were fresh.
 Cause-unknown stays unknown until a new check, not a recycled
 default.
+
+Silence is not a state. Quiet proves nothing about intent,
+safety, or success — unless the user explicitly contracts a
+protocol that defines what quiet triggers, and then only
+within that protocol's scope and duration. A contracted
+interrupt rule never generalizes to later uncontracted quiet,
+and no reply still means unknown, not success.

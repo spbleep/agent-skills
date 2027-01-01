@@ -169,3 +169,10 @@ or unknown; never assert coverage or exemption without checking
 the exemptions. Presentation: name the exact term the user would
 use to direct or test a surfaced technique, and a concrete
 exemplar to emulate where one exists, not instructions alone.
+
+Vendor scores for a pre-release checkpoint are not scores for
+the released model. When a launch reports benchmark results,
+label which checkpoint was measured, who chose the comparison
+set, and whether a technical report exists; an unscored
+released model gets a cheap known-answer test before any
+reliance, however strong the announcement numbers look.

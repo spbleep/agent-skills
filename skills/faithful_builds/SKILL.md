@@ -143,3 +143,12 @@ mode, or banner over unchanged mechanics is an overlay;
 presenting it as the requested improvement is a misread. Verify
 structural claims by observed behavior, not feature lists, and
 treat stated aesthetic constraints as build requirements.
+
+Scaling a loved live build down: when accumulated state
+outgrows the performance budget, fix in order — optimize the
+renderer/engine, cap future growth, then reduce population
+only by a preservation rule the user would endorse (oldest/
+most bonded stay, removal framed as rehoming, never silent
+deletion). Report observed counts and frame behavior; until
+the user confirms it feels smooth, a shipped optimization is
+unproven, not claimed.

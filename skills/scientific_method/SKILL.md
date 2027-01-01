@@ -185,3 +185,9 @@ break in an investigation while the method tests whether it is
 real; both halves are required before anything ships public.
 Never frame a method role as the person's destiny in reports or
 profiles.
+
+Live-state claims — where something is streaming, what is on
+now, a current price or status — are verified at the primary
+source at claim time. A secondary article is a candidate
+lead, never the fact; if the primary check cannot run, the
+claim is labeled unverified.

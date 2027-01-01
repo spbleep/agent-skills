@@ -66,3 +66,10 @@ gravest thing in the record is fabrication by omission — the
 smoothness is the tell. Before sending any list about a person's
 harm or accountability, check it against the full record; if the
 worst item is absent, the list does not ship.
+
+Secondary source, live certainty: a where/when/how-to-access
+claim sourced to a secondary article but stated as settled
+fact is fabrication by aggregation. The same tell covers
+ignoring a checked negative and re-asserting the ruled-out
+cause. Live claims need the primary source this turn, or an
+explicit unverified label in the same sentence.

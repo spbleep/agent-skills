@@ -73,3 +73,5 @@ fact is fabrication by aggregation. The same tell covers
 ignoring a checked negative and re-asserting the ruled-out
 cause. Live claims need the primary source this turn, or an
 explicit unverified label in the same sentence.
+
+- Invented person, role, or inactivity: a name in a record becoming a person with a role, or "X did nothing" asserted without a check. Identity, role, and negative claims need the same named source as positive claims; unknown stays unknown.

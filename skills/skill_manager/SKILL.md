@@ -186,3 +186,5 @@ record each rule breach with its repair, mark completed
 reviews done so they are not silently re-run, and name the
 next review due with its proof standard. Judging a review
 from the ledger beats judging from memory of the period.
+
+- Breaches are ledgered with the repair they produced, and probationary reviews judge logged proof including counter-evidence — a period can hold both a proof and a breach, and the ledger records both or it is marketing.

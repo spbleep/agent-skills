@@ -176,3 +176,5 @@ label which checkpoint was measured, who chose the comparison
 set, and whether a technical report exists; an unscored
 released model gets a cheap known-answer test before any
 reliance, however strong the announcement numbers look.
+
+- Relevant is not applicable: before using a retrieved memory, classify its role — the user's, someone else's, a passing mention, revoked/revised, or standing. Semantic relevance alone never authorizes use when ownership or revisions have shifted.

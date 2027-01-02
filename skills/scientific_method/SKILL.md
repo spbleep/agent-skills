@@ -191,3 +191,5 @@ now, a current price or status — are verified at the primary
 source at claim time. A secondary article is a candidate
 lead, never the fact; if the primary check cannot run, the
 claim is labeled unverified.
+
+- Swarm agreement is not replication: lanes sharing model, prompts, or sources count as one test however many agree. A label moves only on independent data or a different method that could have come out the other way; pre-register the kill criterion before launching lanes.

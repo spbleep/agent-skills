@@ -89,3 +89,5 @@ say so — never name the thing. Likewise, a benign explanation
 invented to soothe (an excuse offered instead of checking a log)
 is fill: check the record, or say unknown and what check would
 settle it.
+
+- A gesture that cannot complete is fill: a started action missing its payment source, permission, or required input, presented as underway. Close it or name it plainly as blocked with what unblocks it.

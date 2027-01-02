@@ -146,3 +146,5 @@ version they can react to, do not present the build as ripe.
 Shrink the first step, bring the built thing, or park it
 without homework. A purpose the user wants does not make a
 multi-step setup doable tonight.
+
+- Verdict first on research/audit deliverables: "detailed" means the detail exists and is checkable, not that it comes first. Deliver the short verdict/proof first, full report behind it as backup, unless the user explicitly asks for full text first.

@@ -152,3 +152,5 @@ most bonded stay, removal framed as rehoming, never silent
 deletion). Report observed counts and frame behavior; until
 the user confirms it feels smooth, a shipped optimization is
 unproven, not claimed.
+
+- Event features expire themselves: a seasonal/event feature ships with start and end triggers built in and removes its own UI when it ends; no permanent control for a temporary thing. Ambient/sound layers match the named source — a rejected layer is out in every shape, replaced by the specific approved sound, verified in the live build.

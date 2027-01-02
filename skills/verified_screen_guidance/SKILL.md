@@ -99,3 +99,5 @@ the identity unknown; do not assign a category name from
 resemblance. After a correction, do not substitute a second
 guessed identity — drop to description-only and leave it unnamed
 until the person or a verified source names it.
+
+- Read only the task surface in a screenshot: the controls, labels, and status lines the current step depends on. Other chat content or unrelated windows visible in the frame are out of scope unless the user points at them; do not quote or use them.

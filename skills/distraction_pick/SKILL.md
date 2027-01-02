@@ -124,3 +124,5 @@ bringing it as the answer (it may remain something they
 choose for themselves). Live-event picks are verified the
 same day at the primary source — artist, venue, organizer —
 never asserted from a secondary article.
+
+- A proven familiar that gives the user's hands a job (an incremental game they already have a run in) beats passive watch/listen picks: offer continuing the existing run, not restarting, and retire it when they say it is done.
